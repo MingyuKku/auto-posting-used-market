@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #1f4fd6;
+  --color-accent-soft: #e8eeff;
+  --color-accent-strong: #173da8;
+  --color-muted: #4b5362;
+  --color-line: #d3d7df;
+  --color-track: #e7e9ee;
+  --color-warn: #fff1d6;
+  --color-warn-ink: #6b4100;
+  --color-ok: #e4f3e8;
+  --color-ok-ink: #14602e;
+  --color-danger: #a12622;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f5f6f8;
+  color: #15181d;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+button,
+label {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
